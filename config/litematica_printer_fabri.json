@@ -1,0 +1,7 @@
+{
+  "package": "litematica-printer-fabric-mod",
+  "target": "Litematica 1.21.4 Schematic Printer & EasyPlace Fabric Mod",
+  "version": "v2.3.2",
+  "arch": "x86_64",
+  "salt": "5e1dd6"
+}
